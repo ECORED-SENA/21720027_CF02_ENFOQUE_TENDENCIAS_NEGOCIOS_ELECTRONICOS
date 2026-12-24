@@ -512,8 +512,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t2/img23.png", alt="" ).m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Plataformas publicitarias").ajuste-cajaAcordion.ajuste-vineta
                   p Permiten crear, gestionar y optimizar campañas digitales dirigidas a públicos específicos.
                   p.mb-0 Ejemplos:

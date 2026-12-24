@@ -16,8 +16,8 @@
         h2 1.1 Definición de objetivos comerciales
       p.mb-5 La definición de objetivos comerciales orienta las estrategias de #[i marketing] digital, al establecer metas claras, medibles y alcanzables. Estos objetivos permiten dirigir las acciones hacia resultados concretos, como aumentar ventas, captar clientes, posicionar la marca o fortalecer la fidelización. Los objetivos comerciales en entornos digitales pueden clasificarse en diferentes tipos:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones
               .row.justify-content-center.mb-3
                 .col-12

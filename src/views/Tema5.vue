@@ -307,7 +307,7 @@
             h4 Diseño de portafolio de valor 
             p.mb-0 Describe cómo el valor agregado fortalece negocios digitales mediante portafolios diferenciados, aplicación estratégica, medición de impacto y mejora continua orientada al cliente satisfecho.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Diseno_portafolio_valor.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Diseno_portafolio_valor.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 
