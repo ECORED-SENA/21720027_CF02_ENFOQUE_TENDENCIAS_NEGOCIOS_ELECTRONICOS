@@ -381,27 +381,27 @@ export default {
   referencias: [
     {
       referencia:
-        'Adobe, E. d. (25 de 09 de 2025). Adobe for Business. Obtenido de Campañas de marketing digital: estrategia, ejecución y medición.: ',
+        'Adobe, E. d. (25 de 09 de 2025). Adobe for Business. Obtenido de Campañas de marketing digital: estrategia, ejecución y medición.',
       link: 'https://business.adobe.com/blog/basics/digital-marketing-campaign',
     },
     {
       referencia:
-        'Amespil, J. (29 de 02 de 2024). Salesforce LATAM Blog. Obtenido de CAC: ¿qué es el Costo de Adquisición de Clientes?: ',
+        'Amespil, J. (29 de 02 de 2024). Salesforce LATAM Blog. Obtenido de CAC: ¿qué es el Costo de Adquisición de Clientes?',
       link: 'https://www.salesforce.com/mx/blog/costo-de-adquisicion-de-clientes/',
     },
     {
       referencia:
-        'Cárdenas, F. (17 de 09 de 2024). HubSpot. Obtenido de Valor de vida del cliente: cómo calcular el LTV (con ejemplo): ',
+        'Cárdenas, F. (17 de 09 de 2024). HubSpot. Obtenido de Valor de vida del cliente: cómo calcular el LTV (con ejemplo).',
       link: 'https://blog.hubspot.es/service/valor-de-la-vida-del-cliente-ltv',
     },
     {
       referencia:
-        'Franzolini, D. (03 de 04 de 2025). HubSpot. Obtenido de Qué es marketing automation y cuáles son sus beneficios: ',
+        'Franzolini, D. (03 de 04 de 2025). HubSpot. Obtenido de Qué es marketing automation y cuáles son sus beneficios.',
       link: 'https://blog.hubspot.es/marketing/que-es-el-marketing-automation-y-para-que-sirve#que-es',
     },
     {
       referencia:
-        'Leung, A. X. (26 de 01 de 2022). Amplitude. Obtenido de ¿Qué es la analítica digital? Definición, ejemplos y herramientas.: ',
+        'Leung, A. X. (26 de 01 de 2022). Amplitude. Obtenido de ¿Qué es la analítica digital? Definición, ejemplos y herramientas.',
       link: 'https://amplitude.com/blog/digital-analytics',
     },
   ],
@@ -412,7 +412,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06. Responsable del Ecosistema Virtual de Recursos Educativos Digitales ',
+            'Profesional G06. Responsable del Ecosistema Virtual de Recursos Educativos Digitales ',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {

@@ -245,22 +245,22 @@
                         .lista-ol--cuadro__vineta
                           span 1
                         | 
-                        p.mb-0 Ajuste de segmentación
+                        p.mb-0 Ajuste de segmentación.
                       li 
                         .lista-ol--cuadro__vineta
                           span 2
                         | 
-                        p.mb-0 Mejora de contenido
+                        p.mb-0 Mejora de contenido.
                       li 
                         .lista-ol--cuadro__vineta
                           span 3
                         | 
-                        p.mb-0 Optimización de páginas de destino
+                        p.mb-0 Optimización de páginas de destino.
                       li 
                         .lista-ol--cuadro__vineta
                           span 4
                         | 
-                        p.mb-0 Ajuste de campañas publicitarias
+                        p.mb-0 Ajuste de campañas publicitarias.
             .col-xl-6.col-md-9(data-aos="fade-left")
               .box___card_sinbordes.box___card_sinbordes_color.h-100
                 .row.justify-content-center.mb-3
@@ -430,11 +430,11 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Si LTV > CAC → el negocio es rentable
+                        | Si LTV > CAC → el negocio es rentable.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Si LTV < CAC → el negocio presenta pérdidas
+                        | Si LTV < CAC → el negocio presenta pérdidas.
           p.mb-5 De lo anterior, se invita a conocer el siguiente ejemplo:
       .row.justify-content-center.mb-5
         .col-xl-10
@@ -668,11 +668,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Seguimiento de compras
+                      | Seguimiento de compras.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Formularios completados
+                      | Formularios completados.
                   p.mb-0 Estas herramientas ayudan a evaluar la efectividad de las estrategias de conversión.
                 .col-xl-6
                   figure
@@ -686,11 +686,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Optimización de anuncios
+                      | Optimización de anuncios.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Automatización de procesos
+                      | Automatización de procesos.
                   p.mb-0 Estas herramientas permiten mejorar la eficiencia y reducir errores.
                 .col-xl-6
                   figure
@@ -704,7 +704,7 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Plataformas CRM
+                      | Plataformas CRM.
                   p Estos sistemas permiten identificar patrones de compra, segmentar clientes y mejorar estrategias de fidelización.
                   p.mb-0 La integración de estas herramientas permite a las organizaciones realizar un análisis completo del desempeño de sus estrategias digitales, facilitando la optimización continua y la mejora del negocio.
                 .col-xl-6

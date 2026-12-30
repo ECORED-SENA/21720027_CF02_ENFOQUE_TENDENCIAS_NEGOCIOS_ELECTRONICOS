@@ -89,19 +89,19 @@
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Tráfico web
+                | Tráfico web.
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Alcance
+                | Alcance.
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Costo por clic (CPC)
+                | Costo por clic (CPC).
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Tasa de interacción
+                | Tasa de interacción.
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t3/img3.png', alt='').m-auto
@@ -118,7 +118,7 @@
             .col
               h4.mb-4 Pódcast
               TarjetaAudio.color-acento-contenido.mb-4(
-                  texto="“Del primer clic a la compra: el recorrido del cliente digital.”"
+                  texto="Del primer clic a la compra: el recorrido del cliente digital."
                   :audio="audio1"
                   @audio-hover="mostrarIndicadorTarjetaAudio = false"
                 )
@@ -262,19 +262,19 @@
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Formularios largos
+                    | Formularios largos.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Costos ocultos
+                    | Costos ocultos.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Falta de confianza
+                    | Falta de confianza.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Procesos complejos
+                    | Procesos complejos.
       .row.justify-content-center.align-items-center.mb-0
         .col-xl.mb-4.mb-lg-0
           .box___style_2.fit___box_3(data-aos="fade-right")
@@ -286,15 +286,15 @@
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Tasa de abandono
+                | Tasa de abandono.
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Tiempo de compra
+                | Tiempo de compra.
               li.mb-0
                 span.fa-li
                   i.fas.fa-check-circle
-                | Conversión final
+                | Conversión final.
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t3/img11.png', alt='').m-auto
@@ -360,27 +360,27 @@
                         .lista-ol--cuadro__vineta
                           span 1
                         | 
-                        p.mb-0 Medir resultados
+                        p.mb-0 Medir resultados.
                       li 
                         .lista-ol--cuadro__vineta
                           span 2
                         | 
-                        p.mb-0 Analizar datos
+                        p.mb-0 Analizar datos.
                       li 
                         .lista-ol--cuadro__vineta
                           span 3
                         | 
-                        p.mb-0 Identificar fallas
+                        p.mb-0 Identificar fallas.
                       li 
                         .lista-ol--cuadro__vineta
                           span 4
                         | 
-                        p.mb-0 Implementar mejoras
+                        p.mb-0 Implementar mejoras.
                       li 
                         .lista-ol--cuadro__vineta
                           span 5
                         | 
-                        p.mb-0 Evaluar cambios
+                        p.mb-0 Evaluar cambios.
               .box___style_2(data-aos="zoom-in")
                 h5 Ejemplo
                 p.mb-0 Una empresa detecta baja conversión en móviles, optimiza su diseño responsivo y mejora sus resultados.
@@ -400,19 +400,19 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Incrementar ingresos
+                        | Incrementar ingresos.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Mejorar la eficiencia comercial
+                        | Mejorar la eficiencia comercial.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Optimizar recursos
+                        | Optimizar recursos.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Fortalecer la competitividad
+                        | Fortalecer la competitividad.
                 .col-xl-auto.col-md-9(data-aos="fade-left")
                   figure
                     img(src='@/assets/curso/temas/t3/img15.png', alt='').m-auto

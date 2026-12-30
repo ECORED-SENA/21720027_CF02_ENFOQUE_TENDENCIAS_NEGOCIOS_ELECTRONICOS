@@ -521,11 +521,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Google Ads
+                      | Google Ads.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Meta Ads (Facebook e Instagram)
+                      | Meta Ads (Facebook e Instagram).
                   p.mb-3 Estas plataformas permiten segmentar audiencias, definir presupuestos y analizar el rendimiento de los anuncios.
                 .row(titulo="Herramientas de analítica digital").ajuste-cajaAcordion.ajuste-vineta
                   p Permiten medir el comportamiento de los usuarios y evaluar el desempeño de las campañas.
@@ -534,11 +534,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Google Analytics
+                      | Google Analytics.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Paneles de métricas de redes sociales
+                      | Paneles de métricas de redes sociales.
                   p.mb-3 Estas herramientas facilitan el análisis de indicadores como tráfico, conversiones y tiempo de permanencia.
                 .row(titulo="Herramientas de gestión de contenido").ajuste-cajaAcordion.ajuste-vineta
                   p Permiten crear, programar y administrar contenido digital en diferentes canales.
@@ -547,11 +547,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Plataformas de gestión de redes sociales
+                      | Plataformas de gestión de redes sociales.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Sistemas de publicación de contenido
+                      | Sistemas de publicación de contenido.
                   p.mb-3 Estas herramientas ayudan a mantener la consistencia en la comunicación y optimizar la gestión del contenido.
                 .row(titulo="Herramientas de automatización").ajuste-cajaAcordion.ajuste-vineta
                   p Permiten ejecutar acciones de #[i marketing] de forma automática, mejorando la eficiencia del proceso.
@@ -560,11 +560,11 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Automatización de correos electrónicos
+                      | Automatización de correos electrónicos.
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Programación de publicaciones
+                      | Programación de publicaciones.
                   p.mb-3 Estas herramientas reducen el tiempo de ejecución y mejoran la personalización de las estrategias.
                 .row(titulo="Sistemas de gestión de clientes (CRM)").ajuste-cajaAcordion.ajuste-vineta
                   p Permiten almacenar, organizar y gestionar la información de los clientes.
@@ -573,7 +573,7 @@
                     li.mb-0
                       span.fa-li
                         i.fas.fa-check-circle
-                      | Plataformas de gestión de relaciones con clientes
+                      | Plataformas de gestión de relaciones con clientes.
                   p Estos sistemas facilitan el seguimiento de usuarios, la personalización de estrategias y la fidelización.
                   p.mb-3 El uso adecuado de estas herramientas permite mejorar la efectividad de las campañas digitales, optimizar recursos y tomar decisiones basadas en datos.
 

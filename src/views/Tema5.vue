@@ -166,19 +166,19 @@
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Clara
+                    | Clara.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Relevante
+                    | Relevante.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Diferenciada
+                    | Diferenciada.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | Orientada al cliente
+                    | Orientada al cliente.
             .col-xl-auto.col-md-9(data-aos="fade-left")
               figure
                 img(src='@/assets/curso/temas/t5/img6.png', alt='').m-auto

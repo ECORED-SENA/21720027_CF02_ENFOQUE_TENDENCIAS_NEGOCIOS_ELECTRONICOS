@@ -26,19 +26,19 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Comunicación constante
+                        | Comunicación constante.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Respuesta oportuna
+                        | Respuesta oportuna.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Atención personalizada
+                        | Atención personalizada.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Resolución efectiva de problemas
+                        | Resolución efectiva de problemas.
               .row.justify-content-center.align-items-center.mb-0
                 .col-xl.mb-4.mb-lg-0
                   .box___style_2.fit___box_4(data-aos="fade-right")
@@ -138,19 +138,19 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Facilidad de uso de la plataforma
+                        | Facilidad de uso de la plataforma.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Rapidez en el proceso de compra
+                        | Rapidez en el proceso de compra.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Calidad del servicio
+                        | Calidad del servicio.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Cumplimiento de expectativas
+                        | Cumplimiento de expectativas.
               .row.justify-content-center.align-items-center.mb-0
                 .col-xl.mb-4.mb-lg-0
                   .box___style_2.fit___box_5(data-aos="fade-right")
@@ -161,15 +161,15 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Nivel de satisfacción
+                        | Nivel de satisfacción.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Tiempo de permanencia
+                        | Tiempo de permanencia.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Tasa de recompra
+                        | Tasa de recompra.
                 .col-xl-auto.col-md-9(data-aos="fade-left")
                   figure
                     img(src='@/assets/curso/temas/t4/img6.png', alt='').m-auto
@@ -336,27 +336,27 @@
                         .lista-ol--cuadro__vineta
                           span 1
                         | 
-                        p.mb-0 Medición de resultados
+                        p.mb-0 Medición de resultados.
                       li 
                         .lista-ol--cuadro__vineta
                           span 2
                         | 
-                        p.mb-0 Análisis del comportamiento del cliente
+                        p.mb-0 Análisis del comportamiento del cliente.
                       li 
                         .lista-ol--cuadro__vineta
                           span 3
                         | 
-                        p.mb-0 Identificación de oportunidades
+                        p.mb-0 Identificación de oportunidades.
                       li 
                         .lista-ol--cuadro__vineta
                           span 4
                         | 
-                        p.mb-0 Implementación de mejoras
+                        p.mb-0 Implementación de mejoras.
                       li 
                         .lista-ol--cuadro__vineta
                           span 5
                         | 
-                        p.mb-0 Evaluación de impacto
+                        p.mb-0 Evaluación de impacto.
           .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
             .col-lg-auto
               figure
@@ -376,19 +376,19 @@
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Reducir costos de adquisición
+                        | Reducir costos de adquisición.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Incrementar ingresos
+                        | Incrementar ingresos.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Fortalecer la marca
+                        | Fortalecer la marca.
                       li.mb-0
                         span.fa-li
                           i.fas.fa-check-circle
-                        | Generar ventajas competitivas
+                        | Generar ventajas competitivas.
                     p.mb-0 La fidelización no solo permite mantener clientes, sino también consolidar relaciones duraderas que contribuyen al crecimiento y sostenibilidad del negocio electrónico.
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto
